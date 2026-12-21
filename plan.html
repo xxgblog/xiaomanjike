@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的 90 天方案 · 小满即可</title>
+<meta name="description" content="根据孩子的年龄、你当下最想改善的问题和每天可投入的时间，生成一份可打印的 90 天家庭行动方案。">
+<meta property="og:title" content="我的 90 天方案 · 小满即可">
+<meta property="og:description" content="根据孩子的年龄、你当下最想改善的问题和每天可投入的时间，生成一份可打印的 90 天家庭行动方案。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xiaomanjike.com/plan">
+<meta property="og:site_name" content="小满即可">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://xiaomanjike.com/plan">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="小满即可首页">
+      <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5Z"/><path d="M12 12c0-3 2-5 5-5 0 3-2 5-5 5Z"/></svg></span>
+      <span class="logo-text"><strong>小满即可</strong><span>Xiaoman</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="siteNav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="body.html">身体地基</a>
+      <a href="learn.html">学习路径</a>
+      <a href="toolkit.html">实用工具</a>
+      <a href="library.html">知识库</a>
+      <a href="plan.html">我的方案</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">首页</a> / 我的方案</div>
+      <span class="eyebrow">Plan · 90 days</span>
+      <h1>不用改变所有事，<br>先开始一件。</h1>
+      <p>回答三个问题，生成一份属于你家的 90 天行动方案。它不打卡、不评分，只是一张提醒你“下一步做什么”的地图。所有计算都在你的浏览器里完成，不会上传。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:26px">
+    <div class="wrap">
+      <div class="plan-layout">
+        <form class="plan-form no-print" id="planForm">
+          <div class="field">
+            <label for="planAge">孩子现在多大？</label>
+            <select id="planAge">
+              <option value="0-2">0—2 岁</option>
+              <option value="2-4" selected>2—4 岁</option>
+              <option value="4-6">4—6 岁</option>
+              <option value="6-9">6—9 岁</option>
+              <option value="9-12">9—12 岁</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="planConcern">你现在最想改善什么？</label>
+            <select id="planConcern">
+              <option value="emotion" selected>情绪与亲子冲突</option>
+              <option value="focus">专注与自主</option>
+              <option value="social">社交与冲突</option>
+              <option value="reading">阅读与语言</option>
+              <option value="screen">屏幕与感官</option>
+              <option value="habit">习惯与作息</option>
+            </select>
+            <div class="hint">选一个最让你耗神的，不要全选。</div>
+          </div>
+          <div class="field">
+            <label for="planTime">每天大概能投入多少时间？</label>
+            <select id="planTime">
+              <option value="10">10 分钟</option>
+              <option value="20" selected>20 分钟</option>
+              <option value="30">30 分钟</option>
+            </select>
+            <div class="hint">按真实情况选。10 分钟能坚持，胜过 1 小时的计划。</div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">生成我的 90 天方案</button>
+          <p class="disclaimer" style="margin-top:12px">本工具提供通用建议，不构成心理、医疗或教育诊断。请根据孩子的实际状态调整。</p>
+        </form>
+
+        <div>
+          <div class="empty-state" id="planEmpty">
+            <b>你的方案会出现在这里</b>
+            选择年龄、关注点和每天可投入的时间，然后点击“生成”。
+          </div>
+          <div class="plan-output" id="planOutput" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:34px">
+        <div class="card"><h3 style="font-size:17px">1. 先做两周</h3><p>从清单里选第一项，连续做 14 天。不要同时开始五件。</p></div>
+        <div class="card"><h3 style="font-size:17px">2. 观察反应</h3><p>有效的留下，让你更焦虑的放下。方案是地图，不是合同。</p></div>
+        <div class="card"><h3 style="font-size:17px">3. 每月回看</h3><p>用“月度观察表”记一句话。三个月后，你会看见自己的模式。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5Z"/><path d="M12 12c0-3 2-5 5-5 0 3-2 5-5 5Z"/></svg></span><strong style="font-family:var(--serif);font-size:18px;color:#fff">小满即可</strong></div>
+        <p>小满即可是一个关于 0—12 岁家庭教育的公益知识库。把有依据的知识，拆成每天做得到的一件小事。<br>由小小哥发起，邦帮 BBSide 支持。</p>
+      </div>
+      <div><h4>学习</h4><a href="learn.html">学习路径</a><a href="learn.html#m1">安全感与依恋</a><a href="learn.html#m3">情绪与共情</a><a href="library.html">理论与书单</a></div>
+      <div><h4>使用</h4><a href="toolkit.html">养育自评</a><a href="toolkit.html#scripts">对话脚本</a><a href="toolkit.html#checklists">分龄清单</a><a href="plan.html">90 天方案</a></div>
+      <div><h4>关于</h4><a href="about.html">使命与原则</a><a href="about.html#license">开放许可</a><a href="about.html#sources">参考来源</a><a href="about.html#disclaimer">免责声明</a></div>
+    </div>
+    <div class="license"><span>© 2026 小满即可 · 公益项目 · 内容采用 CC BY-NC-SA 4.0 许可</span><span>不构成医疗或心理诊断建议 · 无广告 · 无追踪</span></div>
+  </div>
+</footer>
+<script src="assets/books.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实用工具 · 小满即可</title>
+<meta name="description" content="养育节奏自评、情绪冲突对话脚本、分龄行动清单与可打印模板。把家庭教育的知识变成今天就能做的动作。">
+<meta property="og:title" content="实用工具 · 小满即可">
+<meta property="og:description" content="养育节奏自评、情绪冲突对话脚本、分龄行动清单与可打印模板。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xiaomanjike.com/toolkit">
+<meta property="og:site_name" content="小满即可">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://xiaomanjike.com/toolkit">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="小满即可首页">
+      <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5Z"/><path d="M12 12c0-3 2-5 5-5 0 3-2 5-5 5Z"/></svg></span>
+      <span class="logo-text"><strong>小满即可</strong><span>Xiaoman</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="siteNav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="body.html">身体地基</a>
+      <a href="learn.html">学习路径</a>
+      <a href="toolkit.html">实用工具</a>
+      <a href="library.html">知识库</a>
+      <a href="plan.html">我的方案</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">首页</a> / 实用工具</div>
+      <span class="eyebrow">Practice · tools</span>
+      <h1>把知识，<br>变成今天就能做的动作。</h1>
+      <p>四件工具：做一次自评，找到一句能说的话，领一张分龄清单，打印一张家庭模板。所有勾选只保存在你自己的浏览器里。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:18px">
+    <div class="wrap">
+      <div class="tool-tabs no-print" role="tablist" aria-label="工具分类">
+        <button class="tool-tab active" type="button" data-panel="panel-assess" role="tab" aria-selected="true">养育节奏自评</button>
+        <button class="tool-tab" type="button" data-panel="panel-scripts" role="tab" aria-selected="false">对话脚本</button>
+        <button class="tool-tab" type="button" data-panel="panel-checklists" role="tab" aria-selected="false">分龄清单</button>
+        <button class="tool-tab" type="button" data-panel="panel-print" role="tab" aria-selected="false">打印模板</button>
+      </div>
+
+      <!-- 自评 -->
+      <div class="tool-panel active" id="panel-assess">
+        <div class="panel-head">
+          <h2>家庭养育节奏自评</h2>
+          <p>12 个问题，约 3 分钟。凭第一感觉选择，没有标准答案。结果是一面镜子，不是一张成绩单。</p>
+        </div>
+
+        <form id="assessForm">
+          <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:10px">
+            <span>1 = 几乎从不　2 = 较少　3 = 有时　4 = 经常　5 = 几乎总是</span>
+            <span>共 12 题</span>
+          </div>
+
+          <div class="assess-q"><div class="q">1. 孩子哭闹时，我能先回应情绪，而不是先讲道理。</div>
+            <div class="likert">
+              <label><input type="radio" name="q1" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q1" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q1" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q1" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q1" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">2. 我家的日常节奏（吃饭、睡觉、出门）大体可预测。</div>
+            <div class="likert">
+              <label><input type="radio" name="q2" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q2" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q2" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q2" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q2" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">3. 我离开时，会告诉孩子我去哪里、什么时候回来。</div>
+            <div class="likert">
+              <label><input type="radio" name="q3" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q3" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q3" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q3" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q3" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">4. 我每天给孩子至少两个可以自己做的选择。</div>
+            <div class="likert">
+              <label><input type="radio" name="q4" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q4" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q4" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q4" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q4" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">5. 孩子想自己尝试时，我愿意等一等，而不是替她做完。</div>
+            <div class="likert">
+              <label><input type="radio" name="q5" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q5" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q5" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q5" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q5" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">6. 家里有孩子够得着的书架、水杯或小工具。</div>
+            <div class="likert">
+              <label><input type="radio" name="q6" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q6" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q6" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q6" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q6" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">7. 我能说出孩子的情绪，而不只是制止行为。</div>
+            <div class="likert">
+              <label><input type="radio" name="q7" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q7" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q7" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q7" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q7" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">8. 我允许孩子难过或生气，并陪她待一会儿。</div>
+            <div class="likert">
+              <label><input type="radio" name="q8" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q8" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q8" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q8" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q8" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">9. 我自己情绪失控后，会主动修复关系。</div>
+            <div class="likert">
+              <label><input type="radio" name="q9" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q9" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q9" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q9" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q9" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">10. 我给出的规则少而清楚，并且全家一致。</div>
+            <div class="likert">
+              <label><input type="radio" name="q10" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q10" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q10" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q10" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q10" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">11. 我说“不可以”时，能守住，不用威胁或贿赂。</div>
+            <div class="likert">
+              <label><input type="radio" name="q11" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q11" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q11" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q11" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q11" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-q"><div class="q">12. 我会让孩子承担一些与行为相关的自然后果。</div>
+            <div class="likert">
+              <label><input type="radio" name="q12" value="1" aria-label="几乎从不"><span>1</span></label>
+              <label><input type="radio" name="q12" value="2" aria-label="较少"><span>2</span></label>
+              <label><input type="radio" name="q12" value="3" aria-label="有时"><span>3</span></label>
+              <label><input type="radio" name="q12" value="4" aria-label="经常"><span>4</span></label>
+              <label><input type="radio" name="q12" value="5" aria-label="几乎总是"><span>5</span></label>
+            </div></div>
+
+          <div class="assess-actions">
+            <button class="btn btn-primary" type="submit">查看我的结果</button>
+            <button class="btn btn-secondary" type="button" id="assessReset">重新作答</button>
+          </div>
+        </form>
+
+        <div class="result" id="assessResult" aria-live="polite"></div>
+
+        <div style="margin-top:34px">
+          <h3 style="font-size:22px;margin-bottom:4px">屏幕环境自检</h3>
+          <p style="font-size:13.5px;color:var(--muted);margin-bottom:12px">不需要自责，只看看环境里还有哪些可以调整的地方。</p>
+          <div style="display:grid;gap:8px">
+            <label class="task-item"><input type="checkbox" data-screen>卧室里没有电视、平板或手机充电位。</label>
+            <label class="task-item"><input type="checkbox" data-screen>吃饭时，全家都不看屏幕。</label>
+            <label class="task-item"><input type="checkbox" data-screen>睡前一小时，不使用娱乐性屏幕。</label>
+            <label class="task-item"><input type="checkbox" data-screen>每次使用前，先约定时长，用计时器结束。</label>
+            <label class="task-item"><input type="checkbox" data-screen>孩子看内容时，大人会陪同或至少了解内容。</label>
+            <label class="task-item"><input type="checkbox" data-screen>大人不在孩子面前长时间刷手机。</label>
+          </div>
+          <div class="assess-actions">
+            <button class="btn btn-sage" type="button" id="screenCheckBtn">看看结果</button>
+          </div>
+          <div class="result" id="screenResult" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- 对话脚本 -->
+      <div class="tool-panel" id="panel-scripts">
+        <div class="panel-head" id="scripts">
+          <h2>情绪冲突对话脚本</h2>
+          <p>孩子听不懂抽象的道理，但听得懂具体的说法。把“不要”换成“可以”，把“评价”换成“描述”，把“审判”换成“邀请”。</p>
+        </div>
+        <div class="script-grid">
+          <article class="script-card">
+            <h3>大哭 / 发脾气</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“不许哭。”“再哭就不要你了。”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“你很生气，因为积木倒了。妈妈在这里，哭完我们一起想办法。”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">先接住情绪，再处理事情。被允许哭的孩子，更快学会平静。</p>
+          </article>
+          <article class="script-card">
+            <h3>打人 / 咬人</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“你怎么这么坏！”“再打人就打你。”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“我不会让你打人。你很生气，可以用力跺脚，或者告诉我发生了什么。”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">限制行为，允许情绪，给一个可替代的出口。</p>
+          </article>
+          <article class="script-card">
+            <h3>不肯睡觉</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“赶紧睡！再不睡明天起不来！”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“还有五分钟。我们先把睡衣穿好，然后读两本书，关灯。”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">用预告和固定顺序代替突然打断。可预测，比催促有效。</p>
+          </article>
+          <article class="script-card">
+            <h3>抢玩具 / 冲突</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“你是姐姐，让一下。”“谁先拿到的就是谁的。”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“你们都想要，都觉得不公平。我们想三个办法，让两个人都能玩到。”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">把“谁对谁错”的审判，换成“我们怎么一起解决”的邀请。</p>
+          </article>
+          <article class="script-card">
+            <h3>屏幕时间结束</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“看这么久还看！眼睛不要了？”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“计时器响了，我们说好的一集结束了。你可以自己关，还是我帮你关？”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">先约定，后使用；让结束有可见依据，而不是由大人的情绪决定。</p>
+          </article>
+          <article class="script-card">
+            <h3>拖拉 / 不肯出门</h3>
+            <div class="script-row">
+              <div class="say-box say-dont"><b>不要这样说</b>“快点！每天都磨蹭！”</div>
+              <div class="say-box say-do"><b>试着这样说</b>“还有五分钟。你想先穿鞋，还是先拿书包？你选一个。”</div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">给选择，不给命令；给时间，不给羞辱。</p>
+          </article>
+        </div>
+        <div class="callout" style="margin-top:22px;background:var(--paper2);border-radius:14px;padding:18px;font-size:14px">
+          <strong>一个通用公式：</strong>蹲下 → 描述你看到的 → 命名情绪 → 说明边界 → 给一个可接受的出口。例如：“你把水洒了。你很着急。水不能洒在地上。我们一起拿抹布擦干。”
+        </div>
+      </div>
+
+      <!-- 分龄清单 -->
+      <div class="tool-panel" id="panel-checklists">
+        <div class="panel-head" id="checklists">
+          <h2>分龄行动清单</h2>
+          <p>选一个年龄段，勾选你愿意先尝试的。勾选会保存，但请把它当成提醒，不是打卡任务。</p>
+        </div>
+        <div class="age-tabs no-print" role="tablist" aria-label="年龄段">
+          <button class="age-tab active" type="button" data-age="0-2">0—2 岁</button>
+          <button class="age-tab" type="button" data-age="2-4">2—4 岁</button>
+          <button class="age-tab" type="button" data-age="4-6">4—6 岁</button>
+        </div>
+
+        <div class="age-panel active" id="age-0-2">
+          <div class="task-grid">
+            <label class="task-item"><input type="checkbox" data-key="chk-0-1">固定睡前程序，连续 14 天。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-2">每天 15 分钟地板时间，不指导。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-3">离开时说明去向与回来的时间。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-4">低矮书架，封面朝外，只放 4—6 本。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-5">玩具轮换，每次 5—8 件。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-6">每天一次户外感官探索。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-7">用描述式语言陪伴日常照料。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-0-8">孩子专注时不打断、不递水。</label>
+          </div>
+        </div>
+
+        <div class="age-panel" id="age-2-4">
+          <div class="task-grid">
+            <label class="task-item"><input type="checkbox" data-key="chk-2-1">每天两个有限选择。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-2">设一个儿童尺寸的自助区。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-3">做一套情绪卡，睡前聊一次。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-4">每天一次 10 分钟可预期等待。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-5">每周一次家务合作。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-6">每周一次“勇气小步”。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-7">把“当……然后……”用起来。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-2-8">冲突后做一次修复，而不是冷战。</label>
+          </div>
+        </div>
+
+        <div class="age-panel" id="age-4-6">
+          <div class="task-grid">
+            <label class="task-item"><input type="checkbox" data-key="chk-4-1">早晨 3 分钟计划，晚上 3 分钟回顾。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-2">每天 20—30 分钟深度游戏。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-3">用脚手架四问代替抢答。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-4">启动一个跨天项目。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-5">每周一次合作型桌游。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-6">每周一次家庭会议。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-7">一个固定的家务负责区。</label>
+            <label class="task-item"><input type="checkbox" data-key="chk-4-8">一次自然或可控风险游戏。</label>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:20px;background:var(--sage-light);border-radius:14px;padding:18px;font-size:14px">
+          <strong>不要一次全做。</strong>挑一项，连续做两周。做到之后，再回来勾下一项。
+        </div>
+      </div>
+
+      <!-- 打印模板 -->
+      <div class="tool-panel" id="panel-print">
+        <div class="panel-head">
+          <h2>可打印的家庭模板</h2>
+          <p>不需要精致的手账。一张纸、一支笔，就足够让一周有节奏、让一个月有回看。</p>
+        </div>
+
+        <div class="print-sheet">
+          <h3>一周节奏表</h3>
+          <p class="hint">固定锚点，其余留白。打印后贴在冰箱上，或放在餐桌旁。</p>
+          <table class="blank-table">
+            <thead><tr><th style="width:16%">时段</th><th>工作日</th><th>周末</th></tr></thead>
+            <tbody>
+              <tr><td>早晨</td><td></td><td></td></tr>
+              <tr><td>上午</td><td></td><td></td></tr>
+              <tr><td>午后</td><td></td><td></td></tr>
+              <tr><td>傍晚</td><td></td><td></td></tr>
+              <tr><td>睡前</td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="print-sheet">
+          <h3>月度观察表</h3>
+          <p class="hint">每月 10 分钟。记录你观察到的，而不是你希望看到的。</p>
+          <table class="blank-table">
+            <thead><tr><th style="width:16%">维度</th><th style="width:42%">这个月我观察到的</th><th>下个月想试的一件事</th></tr></thead>
+            <tbody>
+              <tr><td>睡眠</td><td></td><td></td></tr>
+              <tr><td>情绪</td><td></td><td></td></tr>
+              <tr><td>专注</td><td></td><td></td></tr>
+              <tr><td>社交</td><td></td><td></td></tr>
+              <tr><td>语言</td><td></td><td></td></tr>
+              <tr><td>运动</td><td></td><td></td></tr>
+              <tr><td>兴趣</td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="assess-actions no-print">
+          <button class="btn btn-primary" type="button" onclick="window.print()">打印这一页</button>
+        </div>
+        <p class="disclaimer">打印时只会保留模板内容，导航与按钮会自动隐藏。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5Z"/><path d="M12 12c0-3 2-5 5-5 0 3-2 5-5 5Z"/></svg></span><strong style="font-family:var(--serif);font-size:18px;color:#fff">小满即可</strong></div>
+        <p>小满即可是一个关于 0—12 岁家庭教育的公益知识库。把有依据的知识，拆成每天做得到的一件小事。<br>由小小哥发起，邦帮 BBSide 支持。</p>
+      </div>
+      <div><h4>学习</h4><a href="learn.html">学习路径</a><a href="learn.html#m1">安全感与依恋</a><a href="learn.html#m3">情绪与共情</a><a href="library.html">理论与书单</a></div>
+      <div><h4>使用</h4><a href="toolkit.html">养育自评</a><a href="toolkit.html#scripts">对话脚本</a><a href="toolkit.html#checklists">分龄清单</a><a href="plan.html">90 天方案</a></div>
+      <div><h4>关于</h4><a href="about.html">使命与原则</a><a href="about.html#license">开放许可</a><a href="about.html#sources">参考来源</a><a href="about.html#disclaimer">免责声明</a></div>
+    </div>
+    <div class="license"><span>© 2026 小满即可 · 公益项目 · 内容采用 CC BY-NC-SA 4.0 许可</span><span>不构成医疗或心理诊断建议 · 无广告 · 无追踪</span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
