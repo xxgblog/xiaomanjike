@@ -59,7 +59,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 .header-inner{max-width:var(--max);margin:0 auto;padding:13px 24px;display:flex;align-items:center;gap:26px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
-.logo-mark{width:36px;height:36px;border-radius:11px;background:var(--sky);display:grid;place-items:center;color:#fff}
+.logo-mark{width:36px;height:36px;display:grid;place-items:center;color:var(--sky)}
 .logo-text strong{display:block;font-family:var(--serif);font-size:19px;line-height:1.15;letter-spacing:.04em}
 .logo-text span{display:block;font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;font-family:var(--mono)}
 .nav{display:flex;align-items:center;gap:2px;margin-left:auto}
@@ -180,7 +180,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .site-footer a{color:#D8D1C4;text-decoration:none;font-size:13px;display:block;padding:3px 0}
 .site-footer a:hover{color:#fff}
 .footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.footer-logo .logo-mark{background:var(--sky)}
+.footer-logo .logo-mark{color:var(--sky-light)}
 .license{
   border-top:1px solid #3A3833;margin-top:38px;padding-top:18px;
   display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
